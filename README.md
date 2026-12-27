@@ -6,7 +6,7 @@ Nine years in Python and machine learning. Before Armakuni I spent nearly five y
 
 ## Selected work
 
-**[evidence-rag](https://github.com/jaysinghr/Language_Modelling)** · Python, Bedrock, FastAPI<br>
+**[evidence-rag](https://github.com/jaysinghr/evidence-rag)** · Python, Bedrock, FastAPI<br>
 A RAG service that checks its evidence before answering. Its benchmark shows that a similarity threshold stops off-topic questions but catches only 10% of cases where the answer is missing.
 
 **[Rowspring](https://github.com/jaysinghr/rowspring)** · TypeScript, Google Apps Script<br>
