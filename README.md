@@ -6,13 +6,13 @@ Nine years in Python and machine learning. Before Armakuni I spent nearly five y
 
 ## Selected work
 
-**[evidence-rag](https://github.com/jaysinghr/Language_Modelling)** · Python, Bedrock, FastAPI
+**[evidence-rag](https://github.com/jaysinghr/Language_Modelling)** · Python, Bedrock, FastAPI<br>
 A RAG service that checks its evidence before answering. Its benchmark shows that a similarity threshold stops off-topic questions but catches only 10% of cases where the answer is missing.
 
-**[Rowspring](https://github.com/jaysinghr/rowspring)** · TypeScript, Google Apps Script
+**[Rowspring](https://github.com/jaysinghr/rowspring)** · TypeScript, Google Apps Script<br>
 Keeps a Google Calendar in sync with a Google Sheet. The sync logic is a tested core, separate from the Google APIs, and long runs resume where they stopped. [Website](https://jaysinghr.github.io/rowspring/)
 
-**[DL-to-Diffusion](https://github.com/jaysinghr/DL-to-Diffusion)** · PyTorch
+**[DL-to-Diffusion](https://github.com/jaysinghr/DL-to-Diffusion)** · PyTorch<br>
 My build of a small deep learning framework, from matrix multiplication up to Stable Diffusion, following fast.ai's Part 2 course.
 
 ## Tools I use
